@@ -1,6 +1,6 @@
-[gd_scene load_steps=15 format=3]
+[gd_scene format=3 uid="uid://by7vx4ur8mdkn"]
 
-[ext_resource type="Script" path="res://banco.gd" id="1"]
+[ext_resource type="Script" uid="uid://c2kpioibq6igk" path="res://banco.gd" id="1"]
 
 [sub_resource type="RectangleShape2D" id="SueloRampa"]
 size = Vector2(278, 16)
@@ -23,12 +23,12 @@ size = Vector2(20, 80)
 [sub_resource type="RectangleShape2D" id="TopeReposoDerecho"]
 size = Vector2(20, 80)
 
-[sub_resource type="PhysicsMaterial" id="MaterialCaja"]
-friction = 0.4
-bounce = 0.0
-
 [sub_resource type="RectangleShape2D" id="Rampa"]
 size = Vector2(188, 15)
+
+[sub_resource type="PhysicsMaterial" id="MaterialCaja"]
+friction = 0.4
+bounce = 0.7
 
 [sub_resource type="RectangleShape2D" id="CajaRampa"]
 size = Vector2(36, 36)
@@ -42,234 +42,222 @@ size = Vector2(26, 18)
 [sub_resource type="RectangleShape2D" id="Pendulo"]
 size = Vector2(42, 38)
 
-[node name="Banco" type="Node2D"]
+[node name="Banco" type="Node2D" unique_id=820241336]
 script = ExtResource("1")
 
-[node name="Puesto1" type="Polygon2D" parent="."]
+[node name="Puesto1" type="Polygon2D" parent="." unique_id=1849848492]
 position = Vector2(180, 310)
-color = Color(0.10, 0.15, 0.21, 1)
-polygon = PackedVector2Array(-153.0, -207.0, 153.0, -207.0, 153.0, 207.0, -153.0, 207.0)
+color = Color(0.1, 0.15, 0.21, 1)
+polygon = PackedVector2Array(-153, -207, 153, -207, 153, 207, -153, 207)
 
-[node name="Puesto2" type="Polygon2D" parent="."]
+[node name="Puesto2" type="Polygon2D" parent="." unique_id=991698696]
 position = Vector2(510, 310)
-color = Color(0.10, 0.15, 0.21, 1)
-polygon = PackedVector2Array(-153.0, -207.0, 153.0, -207.0, 153.0, 207.0, -153.0, 207.0)
+color = Color(0.1, 0.15, 0.21, 1)
+polygon = PackedVector2Array(-153, -207, 153, -207, 153, 207, -153, 207)
 
-[node name="Puesto3" type="Polygon2D" parent="."]
+[node name="Puesto3" type="Polygon2D" parent="." unique_id=857246324]
 position = Vector2(840, 310)
-color = Color(0.10, 0.15, 0.21, 1)
-polygon = PackedVector2Array(-153.0, -207.0, 153.0, -207.0, 153.0, 207.0, -153.0, 207.0)
+color = Color(0.1, 0.15, 0.21, 1)
+polygon = PackedVector2Array(-153, -207, 153, -207, 153, 207, -153, 207)
 
-[node name="SueloRampa" type="StaticBody2D" parent="."]
+[node name="SueloRampa" type="StaticBody2D" parent="." unique_id=1830959721]
 position = Vector2(180, 465)
 
-[node name="Forma" type="CollisionShape2D" parent="SueloRampa"]
+[node name="Forma" type="CollisionShape2D" parent="SueloRampa" unique_id=689964855]
 shape = SubResource("SueloRampa")
 
-[node name="Dibujo" type="Polygon2D" parent="SueloRampa"]
-position = Vector2(0, 0)
+[node name="Dibujo" type="Polygon2D" parent="SueloRampa" unique_id=341332994]
 color = Color(0.36, 0.49, 0.61, 1)
-polygon = PackedVector2Array(-139.0, -8.0, 139.0, -8.0, 139.0, 8.0, -139.0, 8.0)
+polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
 
-[node name="SueloReposo" type="StaticBody2D" parent="."]
+[node name="SueloReposo" type="StaticBody2D" parent="." unique_id=15696262]
 position = Vector2(510, 465)
 
-[node name="Forma" type="CollisionShape2D" parent="SueloReposo"]
+[node name="Forma" type="CollisionShape2D" parent="SueloReposo" unique_id=407281717]
 shape = SubResource("SueloReposo")
 
-[node name="Dibujo" type="Polygon2D" parent="SueloReposo"]
-position = Vector2(0, 0)
+[node name="Dibujo" type="Polygon2D" parent="SueloReposo" unique_id=1615606611]
 color = Color(0.36, 0.49, 0.61, 1)
-polygon = PackedVector2Array(-139.0, -8.0, 139.0, -8.0, 139.0, 8.0, -139.0, 8.0)
+polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
 
-[node name="SueloPendulo" type="StaticBody2D" parent="."]
+[node name="SueloPendulo" type="StaticBody2D" parent="." unique_id=1439116532]
 position = Vector2(840, 465)
 
-[node name="Forma" type="CollisionShape2D" parent="SueloPendulo"]
+[node name="Forma" type="CollisionShape2D" parent="SueloPendulo" unique_id=1877421000]
 shape = SubResource("SueloPendulo")
 
-[node name="Dibujo" type="Polygon2D" parent="SueloPendulo"]
-position = Vector2(0, 0)
+[node name="Dibujo" type="Polygon2D" parent="SueloPendulo" unique_id=517489245]
 color = Color(0.36, 0.49, 0.61, 1)
-polygon = PackedVector2Array(-139.0, -8.0, 139.0, -8.0, 139.0, 8.0, -139.0, 8.0)
+polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
 
-[node name="TopeRampaIzquierdo" type="StaticBody2D" parent="."]
+[node name="TopeRampaIzquierdo" type="StaticBody2D" parent="." unique_id=539308574]
 position = Vector2(51, 417)
 
-[node name="Forma" type="CollisionShape2D" parent="TopeRampaIzquierdo"]
+[node name="Forma" type="CollisionShape2D" parent="TopeRampaIzquierdo" unique_id=716997556]
 shape = SubResource("TopeRampaIzquierdo")
 
-[node name="Dibujo" type="Polygon2D" parent="TopeRampaIzquierdo"]
-position = Vector2(0, 0)
+[node name="Dibujo" type="Polygon2D" parent="TopeRampaIzquierdo" unique_id=572985285]
 color = Color(0.36, 0.49, 0.61, 1)
-polygon = PackedVector2Array(-10.0, -40.0, 10.0, -40.0, 10.0, 40.0, -10.0, 40.0)
+polygon = PackedVector2Array(-10, -40, 10, -40, 10, 40, -10, 40)
 
-[node name="TopeRampaDerecho" type="StaticBody2D" parent="."]
+[node name="TopeRampaDerecho" type="StaticBody2D" parent="." unique_id=1831826833]
 position = Vector2(309, 417)
 
-[node name="Forma" type="CollisionShape2D" parent="TopeRampaDerecho"]
+[node name="Forma" type="CollisionShape2D" parent="TopeRampaDerecho" unique_id=903661082]
 shape = SubResource("TopeRampaDerecho")
 
-[node name="Dibujo" type="Polygon2D" parent="TopeRampaDerecho"]
-position = Vector2(0, 0)
+[node name="Dibujo" type="Polygon2D" parent="TopeRampaDerecho" unique_id=641148653]
 color = Color(0.36, 0.49, 0.61, 1)
-polygon = PackedVector2Array(-10.0, -40.0, 10.0, -40.0, 10.0, 40.0, -10.0, 40.0)
+polygon = PackedVector2Array(-10, -40, 10, -40, 10, 40, -10, 40)
 
-[node name="TopeReposoIzquierdo" type="StaticBody2D" parent="."]
+[node name="TopeReposoIzquierdo" type="StaticBody2D" parent="." unique_id=1274978674]
 position = Vector2(381, 417)
 
-[node name="Forma" type="CollisionShape2D" parent="TopeReposoIzquierdo"]
+[node name="Forma" type="CollisionShape2D" parent="TopeReposoIzquierdo" unique_id=1914229567]
 shape = SubResource("TopeReposoIzquierdo")
 
-[node name="Dibujo" type="Polygon2D" parent="TopeReposoIzquierdo"]
-position = Vector2(0, 0)
+[node name="Dibujo" type="Polygon2D" parent="TopeReposoIzquierdo" unique_id=2000635239]
 color = Color(0.36, 0.49, 0.61, 1)
-polygon = PackedVector2Array(-10.0, -40.0, 10.0, -40.0, 10.0, 40.0, -10.0, 40.0)
+polygon = PackedVector2Array(-10, -40, 10, -40, 10, 40, -10, 40)
 
-[node name="TopeReposoDerecho" type="StaticBody2D" parent="."]
+[node name="TopeReposoDerecho" type="StaticBody2D" parent="." unique_id=1169143902]
 position = Vector2(639, 417)
 
-[node name="Forma" type="CollisionShape2D" parent="TopeReposoDerecho"]
+[node name="Forma" type="CollisionShape2D" parent="TopeReposoDerecho" unique_id=822088766]
 shape = SubResource("TopeReposoDerecho")
 
-[node name="Dibujo" type="Polygon2D" parent="TopeReposoDerecho"]
-position = Vector2(0, 0)
+[node name="Dibujo" type="Polygon2D" parent="TopeReposoDerecho" unique_id=527372145]
 color = Color(0.36, 0.49, 0.61, 1)
-polygon = PackedVector2Array(-10.0, -40.0, 10.0, -40.0, 10.0, 40.0, -10.0, 40.0)
+polygon = PackedVector2Array(-10, -40, 10, -40, 10, 40, -10, 40)
 
-[node name="Rampa" type="StaticBody2D" parent="."]
+[node name="Rampa" type="StaticBody2D" parent="." unique_id=949725507]
 position = Vector2(159, 344)
 rotation = 0.25
 
-[node name="Forma" type="CollisionShape2D" parent="Rampa"]
+[node name="Forma" type="CollisionShape2D" parent="Rampa" unique_id=94322531]
 shape = SubResource("Rampa")
 
-[node name="Dibujo" type="Polygon2D" parent="Rampa"]
-position = Vector2(0, 0)
+[node name="Dibujo" type="Polygon2D" parent="Rampa" unique_id=92145940]
 color = Color(0.36, 0.49, 0.61, 1)
-polygon = PackedVector2Array(-94.0, -7.5, 94.0, -7.5, 94.0, 7.5, -94.0, 7.5)
+polygon = PackedVector2Array(-94, -7.5, 94, -7.5, 94, 7.5, -94, 7.5)
 
-[node name="CajaRampa" type="RigidBody2D" parent="."]
+[node name="CajaRampa" type="RigidBody2D" parent="." unique_id=1744864761]
 position = Vector2(99, 220)
 physics_material_override = SubResource("MaterialCaja")
 
-[node name="Forma" type="CollisionShape2D" parent="CajaRampa"]
+[node name="Forma" type="CollisionShape2D" parent="CajaRampa" unique_id=1670996]
 shape = SubResource("CajaRampa")
 
-[node name="Dibujo" type="Polygon2D" parent="CajaRampa"]
-position = Vector2(0, 0)
-color = Color(0.96, 0.70, 0.33, 1)
-polygon = PackedVector2Array(-18.0, -18.0, 18.0, -18.0, 18.0, 18.0, -18.0, 18.0)
+[node name="Dibujo" type="Polygon2D" parent="CajaRampa" unique_id=38375619]
+color = Color(0.96, 0.7, 0.33, 1)
+polygon = PackedVector2Array(-18, -18, 18, -18, 18, 18, -18, 18)
 
-[node name="CajaReposo" type="RigidBody2D" parent="."]
+[node name="CajaReposo" type="RigidBody2D" parent="." unique_id=43237359]
 position = Vector2(430, 438)
 
-[node name="Forma" type="CollisionShape2D" parent="CajaReposo"]
+[node name="Forma" type="CollisionShape2D" parent="CajaReposo" unique_id=1870816065]
 shape = SubResource("CajaReposo")
 
-[node name="Dibujo" type="Polygon2D" parent="CajaReposo"]
-position = Vector2(0, 0)
+[node name="Dibujo" type="Polygon2D" parent="CajaReposo" unique_id=2135354256]
 color = Color(0.39, 0.79, 0.88, 1)
-polygon = PackedVector2Array(-18.0, -18.0, 18.0, -18.0, 18.0, 18.0, -18.0, 18.0)
+polygon = PackedVector2Array(-18, -18, 18, -18, 18, 18, -18, 18)
 
-[node name="Soporte" type="StaticBody2D" parent="."]
+[node name="Soporte" type="StaticBody2D" parent="." unique_id=2050973804]
 position = Vector2(840, 240)
 
-[node name="Forma" type="CollisionShape2D" parent="Soporte"]
+[node name="Forma" type="CollisionShape2D" parent="Soporte" unique_id=1245879065]
 shape = SubResource("Soporte")
 
-[node name="Dibujo" type="Polygon2D" parent="Soporte"]
-position = Vector2(0, 0)
+[node name="Dibujo" type="Polygon2D" parent="Soporte" unique_id=984477755]
 color = Color(0.36, 0.49, 0.61, 1)
-polygon = PackedVector2Array(-13.0, -9.0, 13.0, -9.0, 13.0, 9.0, -13.0, 9.0)
+polygon = PackedVector2Array(-13, -9, 13, -9, 13, 9, -13, 9)
 
-[node name="Brazo" type="Line2D" parent="."]
+[node name="Brazo" type="Line2D" parent="." unique_id=992950371]
 width = 4.0
-default_color = Color(0.64, 0.70, 0.79, 1)
+default_color = Color(0.64, 0.7, 0.79, 1)
 
-[node name="Pendulo" type="RigidBody2D" parent="."]
+[node name="Pendulo" type="RigidBody2D" parent="." unique_id=1373791646]
 position = Vector2(840, 310)
 
-[node name="Forma" type="CollisionShape2D" parent="Pendulo"]
+[node name="Forma" type="CollisionShape2D" parent="Pendulo" unique_id=725082470]
 shape = SubResource("Pendulo")
 
-[node name="Dibujo" type="Polygon2D" parent="Pendulo"]
-position = Vector2(0, 0)
+[node name="Dibujo" type="Polygon2D" parent="Pendulo" unique_id=2019193540]
 color = Color(0.83, 0.62, 0.93, 1)
-polygon = PackedVector2Array(-21.0, -19.0, 21.0, -19.0, 21.0, 19.0, -21.0, 19.0)
+polygon = PackedVector2Array(-21, -19, 21, -19, 21, 19, -21, 19)
 
-[node name="Articulacion" type="PinJoint2D" parent="."]
+[node name="Articulacion" type="PinJoint2D" parent="." unique_id=220932248]
 position = Vector2(840, 240)
 node_a = NodePath("../Soporte")
 node_b = NodePath("../Pendulo")
 
-[node name="Titulo" type="Label" parent="."]
-offset_left = 28
-offset_top = 16
+[node name="Titulo" type="Label" parent="." unique_id=839074681]
+offset_left = 28.0
+offset_top = 16.0
 theme_override_font_sizes/font_size = 30
 text = "Banco de física"
 
-[node name="Instrucciones" type="Label" parent="."]
-offset_left = 28
-offset_top = 59
+[node name="Instrucciones" type="Label" parent="." unique_id=857940874]
+offset_left = 28.0
+offset_top = 59.0
 theme_override_font_sizes/font_size = 17
 text = "Reinicia para repetir la caída. Espera a que la caja se duerma antes de darle un impulso."
 
-[node name="TituloRampa" type="Label" parent="."]
-offset_left = 44
-offset_top = 115
+[node name="TituloRampa" type="Label" parent="." unique_id=2008587871]
+offset_left = 44.0
+offset_top = 115.0
 theme_override_font_sizes/font_size = 23
 text = "Rampa"
 
-[node name="TituloReposo" type="Label" parent="."]
-offset_left = 374
-offset_top = 115
+[node name="TituloReposo" type="Label" parent="." unique_id=1729874497]
+offset_left = 374.0
+offset_top = 115.0
 theme_override_font_sizes/font_size = 23
 text = "Reposo"
 
-[node name="TituloPendulo" type="Label" parent="."]
-offset_left = 704
-offset_top = 115
+[node name="TituloPendulo" type="Label" parent="." unique_id=1755821250]
+offset_left = 704.0
+offset_top = 115.0
 theme_override_font_sizes/font_size = 23
 text = "Péndulo"
 
-[node name="AyudaRampa" type="Label" parent="."]
-offset_left = 44
-offset_top = 150
+[node name="AyudaRampa" type="Label" parent="." unique_id=1420460681]
+offset_left = 44.0
+offset_top = 150.0
 theme_override_font_sizes/font_size = 16
 text = "Compara el primer rebote."
 
-[node name="LecturaReposo" type="Label" parent="."]
-offset_left = 374
-offset_top = 150
+[node name="LecturaReposo" type="Label" parent="." unique_id=798181947]
+offset_left = 374.0
+offset_top = 150.0
 theme_override_font_sizes/font_size = 16
 text = "Caja activa"
 
-[node name="AyudaPendulo" type="Label" parent="."]
-offset_left = 704
-offset_top = 150
+[node name="AyudaPendulo" type="Label" parent="." unique_id=2080937840]
+offset_left = 704.0
+offset_top = 150.0
 theme_override_font_sizes/font_size = 16
 text = "Mira el punto donde gira."
 
-[node name="Reiniciar" type="Button" parent="."]
-offset_left = 44
-offset_top = 480
-offset_right = 162
-offset_bottom = 517
+[node name="Reiniciar" type="Button" parent="." unique_id=874041811]
+offset_left = 44.0
+offset_top = 480.0
+offset_right = 162.0
+offset_bottom = 517.0
 text = "Reiniciar"
 
-[node name="Impulso" type="Button" parent="."]
-offset_left = 374
-offset_top = 480
-offset_right = 509
-offset_bottom = 517
+[node name="Impulso" type="Button" parent="." unique_id=580264830]
+offset_left = 374.0
+offset_top = 480.0
+offset_right = 509.0
+offset_bottom = 517.0
 text = "Dar impulso"
 
-[node name="Balancear" type="Button" parent="."]
-offset_left = 704
-offset_top = 480
-offset_right = 839
-offset_bottom = 517
+[node name="Balancear" type="Button" parent="." unique_id=499775807]
+offset_left = 704.0
+offset_top = 480.0
+offset_right = 839.0
+offset_bottom = 517.0
 text = "Balancear"
 
 [connection signal="pressed" from="Reiniciar" to="." method="_on_reiniciar_pressed"]
