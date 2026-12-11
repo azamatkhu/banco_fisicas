@@ -25,10 +25,10 @@ No sé porque esta pasando eso, pero creo que es por valor grande de impulso obv
 
 # Pantalla jugable
 
-** Como ejecutar **:
+**Como ejecutar**:
 Para jugar es necesito ir a la escena main.gd en FileSystem y ejecutarla.
 
-** Como jugar **:
+**Como jugar**:
 Con teclas A y D puedes ir al izquierda o derecho.
 Con teclas W o Espacio puedes saltar y estar en aire. Para seguir en aire o alcanzar necesitas pulsar muchas veces a la tecla de saltar.
 
