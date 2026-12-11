@@ -1,6 +1,4 @@
-res://banco.tscn
-res://README.md
-res://banco.gd
 res://main.tscn
 res://jugador.gd
-res://physics_material.tres
+res://main.gd
+res://README.md

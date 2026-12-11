@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://ddlew1n46fdgn"]
 
+[ext_resource type="Script" uid="uid://w8rmfwbb23l0" path="res://main.gd" id="1_h2yge"]
 [ext_resource type="PhysicsMaterial" uid="uid://rp3ux64rxutw" path="res://physics_material.tres" id="1_ig7tw"]
 [ext_resource type="Script" uid="uid://bh3vtgtdmwoc" path="res://jugador.gd" id="2_0xm2m"]
 
@@ -10,15 +11,29 @@ size = Vector2(614, 16)
 radius = 18.0
 height = 36.0
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1bvp3"]
+size = Vector2(36, 36)
+
+[sub_resource type="LabelSettings" id="LabelSettings_h2yge"]
+font_size = 32
+
 [node name="Main" type="Node2D" unique_id=1118066334]
+script = ExtResource("1_h2yge")
 
 [node name="Puesto1" type="Polygon2D" parent="." unique_id=94272889]
-position = Vector2(501, -412.50006)
-scale = Vector2(3.0980392, 4.490339)
+position = Vector2(559.5, -1772.4998)
+scale = Vector2(5.173202, 11.060386)
 color = Color(0.1, 0.15, 0.21, 1)
-polygon = PackedVector2Array(-153, -207, -0.92510986, -207, 153, -207, 153, 1, 153, 207, -153, 207)
+polygon = PackedVector2Array(-153, -207, -0.92510986, -207, 153, -207, 153, 1, 153, 207, -153, 207, -152.99997, 1.7326965)
+
+[node name="Puesto2" type="Polygon2D" parent="." unique_id=1756590060]
+position = Vector2(588.00006, -2491.0002)
+scale = Vector2(5.173202, 0.8115929)
+color = Color(0.101960786, 0.45490196, 0.21176471, 1)
+polygon = PackedVector2Array(-153, -207, -0.92510986, -207, 153, -207, 153, 1, 153, 207, -5.8395996, 206.99997, -153, 207, -152.99997, 1.7326965)
 
 [node name="Nivel" type="Node2D" parent="." unique_id=1371099042]
+position = Vector2(-129, -19)
 
 [node name="SueloReposo" type="StaticBody2D" parent="Nivel" unique_id=846188434]
 position = Vector2(971, 458)
@@ -46,7 +61,7 @@ scale = Vector2(2.2086332, 1)
 color = Color(0.36, 0.49, 0.61, 1)
 polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
 
-[node name="SueloReposo3" type="StaticBody2D" parent="Nivel" unique_id=1291081558]
+[node name="SueloReposo3" type="StaticBody2D" parent="Nivel" unique_id=1291081558 groups=["obstacles"]]
 position = Vector2(844, 90)
 
 [node name="Forma" type="CollisionShape2D" parent="Nivel/SueloReposo3" unique_id=1709455105]
@@ -59,7 +74,7 @@ scale = Vector2(2.2086332, 1)
 color = Color(0.36, 0.49, 0.61, 1)
 polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
 
-[node name="SueloReposo4" type="StaticBody2D" parent="Nivel" unique_id=1587676735]
+[node name="SueloReposo4" type="StaticBody2D" parent="Nivel" unique_id=1587676735 groups=["obstacles"]]
 position = Vector2(90, 88)
 
 [node name="Forma" type="CollisionShape2D" parent="Nivel/SueloReposo4" unique_id=1246191788]
@@ -72,7 +87,7 @@ scale = Vector2(2.2086332, 1)
 color = Color(0.36, 0.49, 0.61, 1)
 polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
 
-[node name="SueloReposo3" type="StaticBody2D" parent="Nivel/SueloReposo4" unique_id=354105575]
+[node name="SueloReposo3" type="StaticBody2D" parent="Nivel/SueloReposo4" unique_id=354105575 groups=["obstacles"]]
 position = Vector2(871, -345)
 
 [node name="Forma" type="CollisionShape2D" parent="Nivel/SueloReposo4/SueloReposo3" unique_id=1686471311]
@@ -85,7 +100,7 @@ scale = Vector2(2.2086332, 1)
 color = Color(0.36, 0.49, 0.61, 1)
 polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
 
-[node name="SueloReposo4" type="StaticBody2D" parent="Nivel/SueloReposo4" unique_id=1818970836]
+[node name="SueloReposo4" type="StaticBody2D" parent="Nivel/SueloReposo4" unique_id=1818970836 groups=["obstacles"]]
 position = Vector2(117, -347)
 
 [node name="Forma" type="CollisionShape2D" parent="Nivel/SueloReposo4/SueloReposo4" unique_id=512141228]
@@ -98,7 +113,7 @@ scale = Vector2(2.2086332, 1)
 color = Color(0.36, 0.49, 0.61, 1)
 polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
 
-[node name="SueloReposo3" type="StaticBody2D" parent="Nivel/SueloReposo4/SueloReposo4" unique_id=530535757]
+[node name="SueloReposo3" type="StaticBody2D" parent="Nivel/SueloReposo4/SueloReposo4" unique_id=530535757 groups=["obstacles"]]
 position = Vector2(647, -361)
 
 [node name="Forma" type="CollisionShape2D" parent="Nivel/SueloReposo4/SueloReposo4/SueloReposo3" unique_id=947233792]
@@ -111,7 +126,7 @@ scale = Vector2(2.2086332, 1)
 color = Color(0.36, 0.49, 0.61, 1)
 polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
 
-[node name="SueloReposo4" type="StaticBody2D" parent="Nivel/SueloReposo4/SueloReposo4" unique_id=1984328156]
+[node name="SueloReposo4" type="StaticBody2D" parent="Nivel/SueloReposo4/SueloReposo4" unique_id=1984328156 groups=["obstacles"]]
 position = Vector2(-107, -363)
 
 [node name="Forma" type="CollisionShape2D" parent="Nivel/SueloReposo4/SueloReposo4/SueloReposo4" unique_id=562250074]
@@ -124,7 +139,7 @@ scale = Vector2(2.2086332, 1)
 color = Color(0.36, 0.49, 0.61, 1)
 polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
 
-[node name="SueloReposo3" type="StaticBody2D" parent="Nivel/SueloReposo4/SueloReposo4/SueloReposo4" unique_id=658515107]
+[node name="SueloReposo3" type="StaticBody2D" parent="Nivel/SueloReposo4/SueloReposo4/SueloReposo4" unique_id=658515107 groups=["obstacles"]]
 position = Vector2(871, -342)
 
 [node name="Forma" type="CollisionShape2D" parent="Nivel/SueloReposo4/SueloReposo4/SueloReposo4/SueloReposo3" unique_id=339954909]
@@ -137,7 +152,7 @@ scale = Vector2(2.2086332, 1)
 color = Color(0.36, 0.49, 0.61, 1)
 polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
 
-[node name="SueloReposo4" type="StaticBody2D" parent="Nivel/SueloReposo4/SueloReposo4/SueloReposo4" unique_id=1531043847]
+[node name="SueloReposo4" type="StaticBody2D" parent="Nivel/SueloReposo4/SueloReposo4/SueloReposo4" unique_id=1531043847 groups=["obstacles"]]
 position = Vector2(117, -344)
 
 [node name="Forma" type="CollisionShape2D" parent="Nivel/SueloReposo4/SueloReposo4/SueloReposo4/SueloReposo4" unique_id=1691450716]
@@ -145,6 +160,110 @@ position = Vector2(-2, 0)
 shape = SubResource("RectangleShape2D_7dm0k")
 
 [node name="Dibujo" type="Polygon2D" parent="Nivel/SueloReposo4/SueloReposo4/SueloReposo4/SueloReposo4" unique_id=1298560706]
+position = Vector2(3.8146973e-06, 1)
+scale = Vector2(2.2086332, 1)
+color = Color(0.36, 0.49, 0.61, 1)
+polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
+
+[node name="SueloReposo5" type="StaticBody2D" parent="Nivel" unique_id=1457892135 groups=["obstacles"]]
+position = Vector2(338, -1231)
+
+[node name="Forma" type="CollisionShape2D" parent="Nivel/SueloReposo5" unique_id=1556559555]
+position = Vector2(-2, 0)
+shape = SubResource("RectangleShape2D_7dm0k")
+
+[node name="Dibujo" type="Polygon2D" parent="Nivel/SueloReposo5" unique_id=229523934]
+position = Vector2(3.8146973e-06, 1)
+scale = Vector2(2.2086332, 1)
+color = Color(0.36, 0.49, 0.61, 1)
+polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
+
+[node name="SueloReposo3" type="StaticBody2D" parent="Nivel/SueloReposo5" unique_id=1057991197 groups=["obstacles"]]
+position = Vector2(871, -345)
+
+[node name="Forma" type="CollisionShape2D" parent="Nivel/SueloReposo5/SueloReposo3" unique_id=662175246]
+position = Vector2(-2, 0)
+shape = SubResource("RectangleShape2D_7dm0k")
+
+[node name="Dibujo" type="Polygon2D" parent="Nivel/SueloReposo5/SueloReposo3" unique_id=1066698311]
+position = Vector2(3.8146973e-06, 1)
+scale = Vector2(2.2086332, 1)
+color = Color(0.36, 0.49, 0.61, 1)
+polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
+
+[node name="SueloReposo3" type="StaticBody2D" parent="Nivel/SueloReposo5/SueloReposo3" unique_id=143953332 groups=["obstacles"]]
+position = Vector2(-57, 344)
+
+[node name="Forma" type="CollisionShape2D" parent="Nivel/SueloReposo5/SueloReposo3/SueloReposo3" unique_id=1473396497]
+position = Vector2(-2, 0)
+shape = SubResource("RectangleShape2D_7dm0k")
+
+[node name="Dibujo" type="Polygon2D" parent="Nivel/SueloReposo5/SueloReposo3/SueloReposo3" unique_id=145897303]
+position = Vector2(3.8146973e-06, 1)
+scale = Vector2(2.2086332, 1)
+color = Color(0.36, 0.49, 0.61, 1)
+polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
+
+[node name="SueloReposo4" type="StaticBody2D" parent="Nivel/SueloReposo5" unique_id=2132276645 groups=["obstacles"]]
+position = Vector2(117, -347)
+
+[node name="Forma" type="CollisionShape2D" parent="Nivel/SueloReposo5/SueloReposo4" unique_id=1807283285]
+position = Vector2(-2, 0)
+shape = SubResource("RectangleShape2D_7dm0k")
+
+[node name="Dibujo" type="Polygon2D" parent="Nivel/SueloReposo5/SueloReposo4" unique_id=883607568]
+position = Vector2(3.8146973e-06, 1)
+scale = Vector2(2.2086332, 1)
+color = Color(0.36, 0.49, 0.61, 1)
+polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
+
+[node name="SueloReposo3" type="StaticBody2D" parent="Nivel/SueloReposo5/SueloReposo4" unique_id=990886437 groups=["obstacles"]]
+position = Vector2(647, -361)
+
+[node name="Forma" type="CollisionShape2D" parent="Nivel/SueloReposo5/SueloReposo4/SueloReposo3" unique_id=150865213]
+position = Vector2(-2, 0)
+shape = SubResource("RectangleShape2D_7dm0k")
+
+[node name="Dibujo" type="Polygon2D" parent="Nivel/SueloReposo5/SueloReposo4/SueloReposo3" unique_id=1963064565]
+position = Vector2(3.8146973e-06, 1)
+scale = Vector2(2.2086332, 1)
+color = Color(0.36, 0.49, 0.61, 1)
+polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
+
+[node name="SueloReposo4" type="StaticBody2D" parent="Nivel/SueloReposo5/SueloReposo4" unique_id=85303537 groups=["obstacles"]]
+position = Vector2(-107, -363)
+
+[node name="Forma" type="CollisionShape2D" parent="Nivel/SueloReposo5/SueloReposo4/SueloReposo4" unique_id=1905825857]
+position = Vector2(-2, 0)
+shape = SubResource("RectangleShape2D_7dm0k")
+
+[node name="Dibujo" type="Polygon2D" parent="Nivel/SueloReposo5/SueloReposo4/SueloReposo4" unique_id=1870137363]
+position = Vector2(3.8146973e-06, 1)
+scale = Vector2(2.2086332, 1)
+color = Color(0.36, 0.49, 0.61, 1)
+polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
+
+[node name="SueloReposo3" type="StaticBody2D" parent="Nivel/SueloReposo5/SueloReposo4/SueloReposo4" unique_id=738236016]
+position = Vector2(871, -342)
+
+[node name="Forma" type="CollisionShape2D" parent="Nivel/SueloReposo5/SueloReposo4/SueloReposo4/SueloReposo3" unique_id=341308079]
+position = Vector2(-2, 0)
+shape = SubResource("RectangleShape2D_7dm0k")
+
+[node name="Dibujo" type="Polygon2D" parent="Nivel/SueloReposo5/SueloReposo4/SueloReposo4/SueloReposo3" unique_id=1939006423]
+position = Vector2(3.8146973e-06, 1)
+scale = Vector2(2.2086332, 1)
+color = Color(0.36, 0.49, 0.61, 1)
+polygon = PackedVector2Array(-139, -8, 139, -8, 139, 8, -139, 8)
+
+[node name="SueloReposo4" type="StaticBody2D" parent="Nivel/SueloReposo5/SueloReposo4/SueloReposo4" unique_id=422303586]
+position = Vector2(117, -344)
+
+[node name="Forma" type="CollisionShape2D" parent="Nivel/SueloReposo5/SueloReposo4/SueloReposo4/SueloReposo4" unique_id=1734082799]
+position = Vector2(-2, 0)
+shape = SubResource("RectangleShape2D_7dm0k")
+
+[node name="Dibujo" type="Polygon2D" parent="Nivel/SueloReposo5/SueloReposo4/SueloReposo4/SueloReposo4" unique_id=1350280785]
 position = Vector2(3.8146973e-06, 1)
 scale = Vector2(2.2086332, 1)
 color = Color(0.36, 0.49, 0.61, 1)
@@ -165,3 +284,27 @@ polygon = PackedVector2Array(-18, -18, 18, -18, 18, 18, -18, 18)
 [node name="Camera2D" type="Camera2D" parent="Jugador" unique_id=426193262]
 limit_smoothed = true
 position_smoothing_enabled = true
+
+[node name="Area2D" type="Area2D" parent="Jugador" unique_id=841077718]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Jugador/Area2D" unique_id=65099278]
+shape = SubResource("RectangleShape2D_1bvp3")
+
+[node name="Label" type="Label" parent="." unique_id=1945267]
+visible = false
+offset_left = 521.0
+offset_top = 319.0
+offset_right = 561.0
+offset_bottom = 342.0
+text = "has perdido
+pulsa R para reiniciar"
+
+[node name="Label2" type="Label" parent="." unique_id=878008878]
+offset_left = 590.0
+offset_top = -2495.0
+offset_right = 827.0
+offset_bottom = -2450.0
+text = "HAS GANADO!!!"
+label_settings = SubResource("LabelSettings_h2yge")
+
+[connection signal="body_entered" from="Jugador/Area2D" to="Jugador" method="_on_area_2d_body_entered"]

@@ -1,2 +1,5 @@
+Label
+CollisionShape2D
+Area2D
 Camera2D
 Node2D

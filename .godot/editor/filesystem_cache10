@@ -1,5 +1,8 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796817836
-banco.gd::GDScript::6689509712149792398::1796817500::0::1::::<>Node2D<><>0<>0<><>::
-banco.tscn::PackedScene::-1::1796817500::0::1::::<><><>0<>0<><>::res://banco.gd
-README.md::TextFile::-1::1796817761::0::1::::<><><>0<>0<><>::
+::res://::1796985883
+banco.gd::GDScript::6689509712149792398::1796819311::0::1::::<>Node2D<><>0<>0<><>::
+banco.tscn::PackedScene::4138330704133918717::1796819789::0::1::::<><><>0<>0<><>::uid://c2kpioibq6igk::::res://banco.gd<>uid://rp3ux64rxutw::::res://physics_material.tres
+jugador.gd::GDScript::86378073466173478::1796821199::0::1::::Jugador<>RigidBody2D<><>0<>0<><>::
+main.tscn::PackedScene::7392820279773846493::1796822118::0::1::::<><><>0<>0<><>::uid://rp3ux64rxutw::::res://physics_material.tres<>uid://bh3vtgtdmwoc::::res://jugador.gd
+physics_material.tres::PhysicsMaterial::1225913057100269076::1796820984::0::1::::<><><>0<>0<><>::
+README.md::TextFile::-1::1796819539::0::1::::<><><>0<>0<><>::

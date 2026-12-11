@@ -21,3 +21,9 @@ func _physics_process(delta: float) -> void:
 		if !saltando:
 			saltando = true
 			self.apply_central_impulse(Vector2.UP * impulso_saltar)		
+
+
+func _on_area_2d_body_entered(body: Node2D) -> void:
+	if body.is_in_group("obstacles"):
+		queue_free()
+		$"../Label".show()

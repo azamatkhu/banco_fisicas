@@ -1,3 +1,4 @@
+# Act33 - Banco de física
 ## Pruebas
 
 **Prueba con bounce**:
@@ -20,3 +21,15 @@ Si dar al balancear al tiempo, la caja se balancea perfectamente sin pararse. Lo
 
 Al cambiar una variable en banco.gd `@export var impulso_pendulo: float = 4444.0`, si doy al balancear, la caja se balancea muy rapido, pero si doy otro clic al boton se cambia su direccion. 
 No sé porque esta pasando eso, pero creo que es por valor grande de impulso obviamente.
+
+
+# Pantalla jugable
+
+** Como ejecutar **:
+Para jugar es necesito ir a la escena main.gd en FileSystem y ejecutarla.
+
+** Como jugar **:
+Con teclas A y D puedes ir al izquierda o derecho.
+Con teclas W o Espacio puedes saltar y estar en aire. Para seguir en aire o alcanzar necesitas pulsar muchas veces a la tecla de saltar.
+
+Para ganar necesitas llegar al ariba de nivel, sin tocar obstaculos o sin caerse afuera del nivel
